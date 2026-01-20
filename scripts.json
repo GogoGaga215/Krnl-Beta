@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Test Script",
+    "category": "Utility",
+    "url": "https://raw.githubusercontent.com/GogoGaga215/Krnl-Beta/main/test.lua"
+  },
+  {
+    "name": "Test Lua Script",
+    "category": "Lua",
+    "url": "https://raw.githubusercontent.com/GogoGaga215/Krnl-Beta/main/example.lua"
+  }
+]
